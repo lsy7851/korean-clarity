@@ -1,0 +1,8 @@
+{
+  "name": "korean-clarity",
+  "version": "0.1.0",
+  "description": "한국어 글을 명료하게 쓰고 다듬는 에이전트 스킬 모음",
+  "author": { "name": "lsy7851" },
+  "repository": "https://github.com/lsy7851/korean-clarity",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "korean-clarity",
+  "owner": { "name": "lsy7851" },
+  "description": "한국어 글을 명료하게 쓰고 다듬는 에이전트 스킬 모음",
+  "plugins": [
+    {
+      "name": "korean-clarity",
+      "source": "./",
+      "description": "한국어 글을 명료하게 쓰고 다듬는 에이전트 스킬 모음"
+    }
+  ]
+}
